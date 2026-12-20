@@ -32,7 +32,7 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/languages-dark.5494d706.svg"/><img src="./atelier/languages.fa0abaee.svg" width="100%" alt="Top languages"/></picture>
 </p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/activity-dark.af4a3bb5.svg"/><img src="./atelier/activity.568c7cd2.svg" width="100%" alt="Contribution activity"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/activity-dark.acbf5403.svg"/><img src="./atelier/activity.c703c24c.svg" width="100%" alt="Contribution activity"/></picture></p>
 
 <!-- readme-atelier:end -->
 
