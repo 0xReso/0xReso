@@ -28,11 +28,11 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/header-dark.c046667a.svg"/><img src="./atelier/header.40179892.svg" width="100%" alt="Ayush / 0xReso"/></picture></p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/stats-dark.07757b5d.svg"/><img src="./atelier/stats.bbd9344f.svg" width="100%" alt="GitHub stats"/></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/languages-dark.dc00fce8.svg"/><img src="./atelier/languages.f4a65570.svg" width="100%" alt="Top languages"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/stats-dark.d5293843.svg"/><img src="./atelier/stats.d7ec4f59.svg" width="100%" alt="GitHub stats"/></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/languages-dark.ddda2f86.svg"/><img src="./atelier/languages.b8316aa2.svg" width="100%" alt="Top languages"/></picture>
 </p>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/activity-dark.ae250a3b.svg"/><img src="./atelier/activity.0494f98e.svg" width="100%" alt="Contribution activity"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./atelier/activity-dark.3e5ee50f.svg"/><img src="./atelier/activity.8be7ddc6.svg" width="100%" alt="Contribution activity"/></picture></p>
 
 <!-- readme-atelier:end -->
 
